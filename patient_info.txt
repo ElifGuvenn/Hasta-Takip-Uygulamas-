@@ -1,0 +1,20 @@
+Hasta Bilgileri:
+T.C.: 653479280
+Ad: Elif
+Soyad: jhhyjhgn
+Cinsiyet: Kadın
+Yaş: 21
+Kan Grubu: AB+
+Kilo: 60
+Boy: 172
+**********
+Hasta Bilgileri:
+T.C.: 784563328
+Ad: Nilay
+Soyad: Kuru
+Cinsiyet: Kadın
+Yaş: 20
+Kan Grubu: A+
+Kilo: 60
+Boy: 185
+**********
